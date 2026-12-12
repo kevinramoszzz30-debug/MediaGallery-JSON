@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "id": 101,
+      "title": "Big Buck Bunny",
+      "kind": "video",
+      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+    },
+    {
+      "id": 102,
+      "title": "Elephants Dream",
+      "kind": "video",
+      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4"
+    }
+  ]
+}
