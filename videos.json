@@ -2,15 +2,15 @@
   "items": [
     {
       "id": 101,
-      "title": "Big Buck Bunny",
+      "title": "Video de prueba 1",
       "kind": "video",
-      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+      "url": "https://loremfile.dev/mp4/sample.mp4"
     },
     {
       "id": 102,
-      "title": "Elephants Dream",
+      "title": "Video de prueba 2",
       "kind": "video",
-      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4"
+      "url": "https://loremfile.dev/mp4/sample.mp4"
     }
   ]
 }
